@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Painel ADM | Ranking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<button class="voltar" onclick="history.back()">← Voltar</button>
+
+<div id="loginBox">
+  <h2>Login ADM</h2>
+  <input id="user" placeholder="Usuário">
+  <input id="pass" type="password" placeholder="Senha">
+  <button onclick="login()">Entrar</button>
+</div>
+
+<div id="painel" style="display:none;">
+  <h1>🛠 Painel ADM</h1>
+
+  <input id="nome" placeholder="Nome do jogador">
+  <input id="kills" type="number" placeholder="Kills">
+  <button onclick="addJogador()">Salvar / Atualizar</button>
+
+  <h2>Jogadores</h2>
+  <div id="listaADM"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
