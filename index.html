@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Ranking | Echo Squad</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>🏆 Ranking — Echo Squad</h1>
+
+<div class="menu">
+  <button onclick="mostrar('ranking')">🏆 Ranking Geral</button>
+  <button onclick="mostrar('graficos')">📊 Gráficos</button>
+  <button onclick="window.location.href='admin.html'">🔐 Painel ADM</button>
+</div>
+
+<section id="ranking" class="box"></section>
+
+<section id="graficos" class="box">
+  <h2>Evolução dos Jogadores</h2>
+  <p>(Simulação gráfica básica)</p>
+  <div id="grafico"></div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
