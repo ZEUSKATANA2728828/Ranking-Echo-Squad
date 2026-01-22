@@ -1,0 +1,45 @@
+body {
+  background:#0f0f0f;
+  color:white;
+  font-family:Arial;
+  padding:10px;
+}
+
+h1,h2 {text-align:center;}
+
+.menu button, button {
+  width:100%;
+  padding:10px;
+  margin:5px 0;
+  border:none;
+  background:crimson;
+  color:white;
+  border-radius:8px;
+  font-size:15px;
+}
+
+.box {
+  display:none;
+  background:#1a1a1a;
+  padding:10px;
+  margin-top:10px;
+  border-radius:10px;
+}
+
+.jogador {
+  background:#222;
+  margin:6px 0;
+  padding:8px;
+  border-radius:8px;
+}
+
+.voltar {
+  position:fixed;
+  top:10px;
+  left:10px;
+  background:#222;
+  border:none;
+  color:white;
+  padding:6px 10px;
+  border-radius:50px;
+}
